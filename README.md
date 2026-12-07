@@ -97,10 +97,3 @@ Nexus Mods может потребовать вход в аккаунт и ру�
 При сообщении об ошибке укажи версию FreeDomMods, название и версию сборки, шаг установки и приложи журнал `logs\FreeDomMods.current.log` из папки приложения. Перед публикацией журнала проверь, нет ли в нём личных данных.
 
 [Boosty](https://boosty.to/freedommods) — новости проекта и добровольная поддержка разработки и серверов.
-
-
-Проверить в PowerShell:
-
-```powershell
-Get-FileHash .\FreeDomMods-1.2.0-windows-x64.zip -Algorithm SHA256
-```
