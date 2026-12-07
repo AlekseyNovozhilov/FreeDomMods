@@ -16,7 +16,7 @@ The application is based on the open-source [Wabbajack](https://github.com/wabba
 
 **[Download FreeDomMods 1.2.0 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.2.0/FreeDomMods-1.2.0-windows-x64.zip)**
 
-[All releases](https://github.com/AlekseyNovozhilov/FreeDomMods/releases) · [Telegram community](https://t.me/+68M0I1mG16QxMzli) · [Support the project on Boosty](https://boosty.to/freedommods)
+[All releases](https://github.com/AlekseyNovozhilov/FreeDomMods/releases)
 
 To run the application, download **FreeDomMods-1.2.0-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
 
@@ -96,8 +96,7 @@ Extract each new application version into its own version-named folder. Before s
 
 ## Feedback
 
-The project is under active development and needs testing. Join the [Telegram community](https://t.me/+68M0I1mG16QxMzli) to report a problem, suggest an improvement, request a modlist, or discuss installation.
+The project is under active development and needs testing. Use [GitHub Issues](https://github.com/AlekseyNovozhilov/FreeDomMods/issues) to report a problem or suggest an improvement.
 
 When reporting a problem, include your FreeDomMods version, modlist name and version, installation step, and the `logs\FreeDomMods.current.log` file from the application folder. Check the log for personal information before posting it.
 
-[Boosty](https://boosty.to/freedommods) hosts project news and optional support for development and servers.
