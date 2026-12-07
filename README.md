@@ -16,6 +16,8 @@ FreeDomMods — бесплатное приложение для установ�
 
 [Все версии](https://github.com/AlekseyNovozhilov/FreeDomMods/releases) · [Telegram](https://t.me/+68M0I1mG16QxMzli) · [Поддержать проект на Boosty](https://boosty.to/freedommods)
 
+Для запуска нужен именно **FreeDomMods-1.2.0-windows-x64.zip**. Пункты **Source code (zip / tar.gz)** GitHub добавляет автоматически: это снимки содержимого этого репозитория с документацией, а не пакет приложения.
+
 Для скачивания и использования приложения платная подписка не требуется. Поддержка проекта добровольная.
 
 ## Возможности
