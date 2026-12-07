@@ -39,7 +39,7 @@ Downloading and using the app is free. No paid subscription is required. Support
 ## Quick start
 
 1. Download the ZIP linked above.
-2. Extract the entire archive into a dedicated folder, such as `D:\FreeDomMods\1.2.0`. Keep the `Extractors` and `Tools` folders alongside the executable.
+2. Extract the entire archive into a dedicated folder, such as `C:\FreeDomMods`. Keep the `Extractors` and `Tools` folders alongside the executable.
 3. Run `FreeDomMods.exe` as a regular user. The app is portable; you do not need to install it or install .NET separately.
 4. English is the default language. To switch to Russian, open **Settings → Language → Русский**, save your choice, and restart the app.
 5. Open **P2P**, expand **P2P settings**, enable **Download through BitTorrent and share pieces during downloads**, and click **Save**.
