@@ -14,11 +14,11 @@ The application is based on the open-source [Wabbajack](https://github.com/wabba
 
 ## Download
 
-**[Download FreeDomMods 1.3.2 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.2/FreeDomMods-1.3.2-windows-x64.zip)**
+**[Download FreeDomMods 1.3.3 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.3/FreeDomMods-1.3.3-windows-x64.zip)**
 
 [All releases](https://github.com/AlekseyNovozhilov/FreeDomMods/releases)
 
-To run the application, download **FreeDomMods-1.3.2-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
+To run the application, download **FreeDomMods-1.3.3-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
 
 Downloading and using the app is free. No paid subscription is required. Supporting the project is optional.
 
@@ -30,7 +30,7 @@ Downloading and using the app is free. No paid subscription is required. Support
 - Share identical archives between users of different modlists. Files are matched by their contents, not just their names.
 - Optionally seed downloaded archives.
 - Manage shared files grouped by modlist: enable or disable individual archives, use bulk actions, or remove entries from sharing.
-- Use **Check archives** to check tracker publications and approval requests. A background check also runs once a day while the app is running and sharing is enabled.
+- Use **Check archives** to check tracker publications and approval requests. Selected, verified new archives are checked in background batches approximately 30 seconds after they arrive, without waiting for the entire modlist. A full reconciliation runs on startup and once a day.
 - View missing archives in a manual download list with **Open page** and P2P retry buttons. Downloaded and verified files disappear from the list.
 - Set an upload limit and automatically map ports through UPnP/NAT-PMP on compatible routers.
 - View lifetime BitTorrent download and upload totals, along with current transfer speeds.
@@ -85,6 +85,8 @@ Nexus Mods may require you to sign in and confirm downloads manually. Automatic 
 The two switches control different actions. The first enables P2P downloads and sharing pieces while downloading. The second keeps completed archives seeding. Enable both to download through P2P and continue sharing afterward.
 
 Archives downloaded and verified during modlist downloading or installation are automatically added to your local sharing list with their checkboxes enabled. The global seeding switch determines whether the app shares them. Individual checkboxes let you choose which files to share.
+
+Starting with **1.3.3**, approval requests for selected, verified downloaded archives are submitted while the modlist is still downloading. New arrivals are batched for approximately 30 seconds, and temporary network failures are retried. Partial sets appear under **Archives**; the **Modlists** category still requires confirmation of the complete archive set. Previously acknowledged requests are not resubmitted with every new file.
 
 Tracker publications are moderated. A checked box selects a file for sharing; it does not by itself confirm that the file is published or available to other users. The app can submit approval requests for missing archives. Click **Check archives** to run this check manually.
 
