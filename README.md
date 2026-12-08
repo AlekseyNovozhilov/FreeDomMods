@@ -14,17 +14,18 @@ The application is based on the open-source [Wabbajack](https://github.com/wabba
 
 ## Download
 
-**[Download FreeDomMods 1.2.0 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.2.0/FreeDomMods-1.2.0-windows-x64.zip)**
+**[Download FreeDomMods 1.3.2 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.2/FreeDomMods-1.3.2-windows-x64.zip)**
 
 [All releases](https://github.com/AlekseyNovozhilov/FreeDomMods/releases)
 
-To run the application, download **FreeDomMods-1.2.0-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
+To run the application, download **FreeDomMods-1.3.2-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
 
 Downloading and using the app is free. No paid subscription is required. Supporting the project is optional.
 
 ## Features
 
 - Install modlists from the catalog or a local `.wabbajack` file.
+- Use **Download only** to fetch mod archives without an installed game, then install the modlist later.
 - Download available archives through BitTorrent with integrity verification.
 - Share identical archives between users of different modlists. Files are matched by their contents, not just their names.
 - Optionally seed downloaded archives.
@@ -46,7 +47,20 @@ Downloading and using the app is free. No paid subscription is required. Support
 6. Choose a modlist from the catalog, or click **Install from disk** and select a `.wabbajack` file.
 7. Read the modlist author's instructions. Select your installation and download folders, complete any required account sign-ins, and follow the pre-installation checks.
 
-Each modlist author specifies the required game, DLC, free disk space, and additional components. You still need to meet those requirements.
+Each modlist author specifies the required game, DLC, free disk space, and additional components. Meet those requirements before installing. An installed game is not required for **Download only**.
+
+## Download now, install later
+
+Version **1.3.2** adds **Download only** beside **Install** on the folder selection page.
+
+1. Choose your modlist and select a downloads folder. An installation folder is not required for this mode.
+2. Click **Download only**. The app skips game detection and game-file verification and downloads the mod archives through P2P and regular sources. Any required sign-ins and manual downloads still apply.
+3. When all archives are downloaded and verified, the page displays **Download complete**. Choose **Done** to return to the folder selection page. Installation does not start automatically.
+4. To install later, open the same `.wabbajack` package, select your installation folder and the same downloads folder, then choose **Install**. Normal game checks apply; matching downloaded archives are reused.
+
+This mode does not download the game's own files or extract and install the modlist. Keep the modlist package and the downloaded archives until you are ready to install.
+
+You can use one downloads folder for several modlists. Files with matching hashes are reused; missing archives and different versions are downloaded as needed.
 
 ## How downloads work
 
@@ -70,7 +84,7 @@ Nexus Mods may require you to sign in and confirm downloads manually. Automatic 
 
 The two switches control different actions. The first enables P2P downloads and sharing pieces while downloading. The second keeps completed archives seeding. Enable both to download through P2P and continue sharing afterward.
 
-Archives downloaded and verified during modlist installation are automatically added to your local sharing list with their checkboxes enabled. The global seeding switch determines whether the app shares them. Individual checkboxes let you choose which files to share.
+Archives downloaded and verified during modlist downloading or installation are automatically added to your local sharing list with their checkboxes enabled. The global seeding switch determines whether the app shares them. Individual checkboxes let you choose which files to share.
 
 Tracker publications are moderated. A checked box selects a file for sharing; it does not by itself confirm that the file is published or available to other users. The app can submit approval requests for missing archives. Click **Check archives** to run this check manually.
 
