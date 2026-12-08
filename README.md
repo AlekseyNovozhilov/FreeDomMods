@@ -14,11 +14,11 @@ The application is based on the open-source [Wabbajack](https://github.com/wabba
 
 ## Download
 
-**[Download FreeDomMods 1.3.3 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.3/FreeDomMods-1.3.3-windows-x64.zip)**
+**[Download FreeDomMods 1.3.4 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.4/FreeDomMods-1.3.4-windows-x64.zip)**
 
 [All releases](https://github.com/AlekseyNovozhilov/FreeDomMods/releases)
 
-To run the application, download **FreeDomMods-1.3.3-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
+To run the application, download **FreeDomMods-1.3.4-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
 
 Downloading and using the app is free. No paid subscription is required. Supporting the project is optional.
 
@@ -31,6 +31,7 @@ Downloading and using the app is free. No paid subscription is required. Support
 - Optionally seed downloaded archives.
 - Manage shared files grouped by modlist: enable or disable individual archives, use bulk actions, or remove entries from sharing.
 - Use **Check archives** to check tracker publications and approval requests. Selected, verified new archives are checked in background batches approximately 30 seconds after they arrive, without waiting for the entire modlist. A full reconciliation runs on startup and once a day.
+- Resize the checks and current-step/downloads panels by dragging the horizontal divider. Each panel scrolls independently.
 - View missing archives in a manual download list with **Open page** and P2P retry buttons. Downloaded and verified files disappear from the list.
 - Set an upload limit and automatically map ports through UPnP/NAT-PMP on compatible routers.
 - View lifetime BitTorrent download and upload totals, along with current transfer speeds.
