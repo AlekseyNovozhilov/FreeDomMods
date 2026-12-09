@@ -25,6 +25,7 @@ Downloading and using the app is free. No paid subscription is required. Support
 ## Features
 
 - Install modlists from the catalog or a local `.wabbajack` file.
+- Use **Install** to check the game and required files, reuse downloaded archives, download missing files, and install the modlist into your chosen folder.
 - Use **Download only** to fetch mod archives without an installed game, then install the modlist later.
 - Download available archives through BitTorrent with integrity verification.
 - Share identical archives between users of different modlists. Files are matched by their contents, not just their names.
@@ -49,6 +50,15 @@ Downloading and using the app is free. No paid subscription is required. Support
 7. Read the modlist author's instructions. Select your installation and download folders, complete any required account sign-ins, and follow the pre-installation checks.
 
 Each modlist author specifies the required game, DLC, free disk space, and additional components. Meet those requirements before installing. An installed game is not required for **Download only**.
+
+## Install a modlist
+
+1. Choose a modlist and select an **installation folder** and a **downloads folder**.
+2. Click **Install** to begin preparation. The app checks the game, required files, and existing archives, then helps you download anything missing.
+3. Complete any required sign-ins and manual downloads. Once preparation is complete, click **Install** on the ready screen.
+4. The app extracts the archives and prepares the modlist in your installation folder. After installation, follow any remaining steps in the modlist author's instructions.
+
+If you already used **Download only** or kept archives from an earlier installation, select the same downloads folder to reuse matching files.
 
 ## Download now, install later
 
