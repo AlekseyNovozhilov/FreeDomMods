@@ -14,11 +14,11 @@ The application is based on the open-source [Wabbajack](https://github.com/wabba
 
 ## Download
 
-**[Download FreeDomMods 1.3.7 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.7/FreeDomMods-1.3.7-windows-x64.zip)**
+**[Download FreeDomMods 1.3.8 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.8/FreeDomMods-1.3.8-windows-x64.zip)**
 
 [All releases](https://github.com/AlekseyNovozhilov/FreeDomMods/releases)
 
-To run the application, download **FreeDomMods-1.3.7-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
+To run the application, download **FreeDomMods-1.3.8-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
 
 Downloading and using the app is free. No paid subscription is required. Supporting the project is optional.
 
@@ -80,7 +80,7 @@ The app checks your existing files and looks for missing archives on the tracker
 If some files cannot be downloaded, the installation continues with other sources. Files requiring manual downloads appear in a list.
 
 1. Click **Open page** beside the archive you need.
-2. Download the file and save it to the folder shown in the manual downloads window.
+2. Download the file and save it to the folder shown above the manual download list.
 3. The app detects and verifies the file, then removes it from the list.
 
 The square circular-arrow button to the left of **Open page** retries the P2P download for that archive.
