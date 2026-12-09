@@ -14,11 +14,11 @@ The application is based on the open-source [Wabbajack](https://github.com/wabba
 
 ## Download
 
-**[Download FreeDomMods 1.3.5 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.5/FreeDomMods-1.3.5-windows-x64.zip)**
+**[Download FreeDomMods 1.3.6 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.6/FreeDomMods-1.3.6-windows-x64.zip)**
 
 [All releases](https://github.com/AlekseyNovozhilov/FreeDomMods/releases)
 
-To run the application, download **FreeDomMods-1.3.5-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
+To run the application, download **FreeDomMods-1.3.6-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
 
 Downloading and using the app is free. No paid subscription is required. Supporting the project is optional.
 
@@ -88,6 +88,8 @@ The two switches control different actions. The first enables P2P downloads and 
 Archives downloaded and verified during modlist downloading or installation are automatically added to your local sharing list with their checkboxes enabled. The global seeding switch determines whether the app shares them. Individual checkboxes let you choose which files to share.
 
 Starting with **1.3.3**, approval requests for selected, verified downloaded archives are submitted while the modlist is still downloading. New arrivals are batched for approximately 30 seconds, and temporary network failures are retried. Partial sets appear under **Archives**; the **Modlists** category still requires confirmation of the complete archive set. Previously acknowledged requests are not resubmitted with every new file.
+
+Starting with **1.3.6**, the app automatically checks new tracker approvals approximately once a minute while completed-archive sharing is enabled and the upload limit is above 0%. Selected archives not yet seeding are checked in batches; newly approved files are verified, published and seeded without restarting or clicking **Save**. Temporary network failures are retried. Waiting for approval does not repeatedly read the archive contents.
 
 Tracker publications are moderated. A checked box selects a file for sharing; it does not by itself confirm that the file is published or available to other users. The app can submit approval requests for missing archives. Click **Check archives** to run this check manually.
 
