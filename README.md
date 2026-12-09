@@ -14,11 +14,11 @@ The application is based on the open-source [Wabbajack](https://github.com/wabba
 
 ## Download
 
-**[Download FreeDomMods 1.3.6 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.6/FreeDomMods-1.3.6-windows-x64.zip)**
+**[Download FreeDomMods 1.3.7 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.7/FreeDomMods-1.3.7-windows-x64.zip)**
 
 [All releases](https://github.com/AlekseyNovozhilov/FreeDomMods/releases)
 
-To run the application, download **FreeDomMods-1.3.6-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
+To run the application, download **FreeDomMods-1.3.7-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
 
 Downloading and using the app is free. No paid subscription is required. Supporting the project is optional.
 
