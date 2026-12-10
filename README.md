@@ -14,11 +14,11 @@ The application is based on the open-source [Wabbajack](https://github.com/wabba
 
 ## Download
 
-**[Download FreeDomMods 1.3.8 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.8/FreeDomMods-1.3.8-windows-x64.zip)**
+**[Download FreeDomMods 1.3.9 for Windows x64](https://github.com/AlekseyNovozhilov/FreeDomMods/releases/download/v1.3.9/FreeDomMods-1.3.9-windows-x64.zip)**
 
 [All releases](https://github.com/AlekseyNovozhilov/FreeDomMods/releases)
 
-To run the application, download **FreeDomMods-1.3.8-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
+To run the application, download **FreeDomMods-1.3.9-windows-x64.zip**. GitHub automatically adds **Source code (zip / tar.gz)** links: those are snapshots of this documentation repository, not the application package.
 
 Downloading and using the app is free. No paid subscription is required. Supporting the project is optional.
 
@@ -97,7 +97,7 @@ The two switches control different actions. The first enables P2P downloads and 
 
 Archives downloaded and verified during modlist downloading or installation are automatically added to your local sharing list with their checkboxes enabled. The global seeding switch determines whether the app shares them. Individual checkboxes let you choose which files to share.
 
-Archives selected for sharing are automatically submitted for approval. Once approved, the app publishes and seeds them when sharing is enabled.
+Archives selected for sharing are automatically submitted for approval. Once approved, the app publishes and seeds them when sharing is enabled. Requests show the version from the modlist package used for the download. If an older archive has no saved version information, its version is marked as unknown.
 
 Use **Check archives** to check publication and approval requests for your selected files.
 
